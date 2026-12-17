@@ -7,7 +7,7 @@
           <SplitButton class="keplr-split-button" :label="`${accountName} (${trimAddress(selectedKeplrAccount.address)})`" :model="menuItems"></SplitButton>
       </div>
 
-      <Dialog header="Keplr Wallet" :visible="dialogVisible" :modal="true" :closable="true" :width="400">
+      <Dialog header="Keplr Wallet" v-model:visible="dialogVisible" :modal="true" :closable="true" :width="400">
           <p>To use this application, you need to have the Keplr wallet extension installed in your browser.</p>
           <p>
               If you're using Google Chrome, you can install it from the
